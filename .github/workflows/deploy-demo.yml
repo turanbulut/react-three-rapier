@@ -1,5 +1,6 @@
 name: Deploy React Three Rapier demo
 
+# Publish the Vite demo to the repository's GitHub Pages site.
 on:
   push:
     branches: [main]
