@@ -96,7 +96,7 @@ export function PhysicsLab() {
       </RigidBody>
       {balls.map((ball) => <BallBody key={ball.id} ball={ball} />)}
       <Html fullscreen>
-        <div style={{ position: "absolute", top: 14, right: 14, width: "min(310px, calc(100vw - 270px))", minWidth: 190, color: "#0f172a", fontFamily: "system-ui, sans-serif", pointerEvents: "none" }}>
+        <div style={{ position: "absolute", top: 14, right: 14, width: "min(340px, calc(100vw - 24px))", minWidth: 0, color: "#0f172a", fontFamily: "system-ui, sans-serif", pointerEvents: "none" }}>
           <div style={{ background: "rgba(255,255,255,.94)", border: "1px solid rgba(15,23,42,.12)", borderRadius: 16, padding: 14, boxShadow: "0 8px 30px #0f172a22", pointerEvents: "auto" }}>
             <div style={{ fontSize: 17, fontWeight: 800 }}>3D Fizik Laboratuvarı</div>
             <div style={{ fontSize: 12, color: "#475569", marginTop: 3 }}>Topları bırak, çarpışmaları izle, yerçekimini değiştir.</div>
