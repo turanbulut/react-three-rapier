@@ -1,6 +1,5 @@
 name: Deploy React Three Rapier demo
 
-# Publish the Vite demo to the repository's GitHub Pages site.
 on:
   push:
     branches: [main]
@@ -18,9 +17,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -31,7 +33,7 @@ jobs:
       - name: Build demo for GitHub Pages
         run: yarn workspace demo build --base=/react-three-rapier/
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: demo/dist
 
