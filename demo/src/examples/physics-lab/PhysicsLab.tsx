@@ -50,17 +50,17 @@ export function PhysicsLab() {
     setBalls(makeBalls(nextId, 8));
     setNextId((current) => current + 8);
     setPausedLocal(false);
-    setPaused(false);
+    setPaused?.(false);
   };
 
   const changeGravity = (value: number) => {
     setGravityValue(value);
-    setGravity(value);
+    setGravity?.(value);
   };
 
   const togglePause = () => {
     setPausedLocal((current) => {
-      setPaused(!current);
+      setPaused?.(!current);
       return !current;
     });
   };
